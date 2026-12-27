@@ -63,6 +63,7 @@ AI-powered tools for video generation, editing, and enhancement.
 | [Runway](https://runwayml.com)        | [Basic](https://runwayml.com/pricing) (12 \$/m) | No     | Yes       | No          |
 | [Synthesia](https://www.synthesia.io) | [Starter](https://www.synthesia.io/pricing) (30 \$/m) | No | No | No |
 | [Pika](https://pika.art)              | Free during beta                                | No     | Yes       | No          |
+| [LobbyClip](https://www.lobbyclip.com/) | [One video](https://www.lobbyclip.com/) ($4.99 at 480p; no subscription) | One lifetime 3s 480p trial for eligible Google accounts during daily trial hours, capacity permitting | No permanent free AI video plan; separate free PNG layout preview | No |
 
 ---
 
